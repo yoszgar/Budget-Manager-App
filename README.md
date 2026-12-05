@@ -79,7 +79,7 @@ USD values are not converted, so there is no single overall total.
 - Money is stored as floats and rounded to 2 decimals in reports.
 
 ### Reviewed version
-Commit: `PASTE-COMMIT-ID-HERE`
+Commit: a3bcc4b
 
 ## Known limitations
 - Importing the same CSV twice creates duplicates
