@@ -1,0 +1,9 @@
+currency,category,total_spent,share_of_expenses_pct
+EUR,rent,1500.0,76.59
+EUR,food,248.6,12.69
+EUR,health,75.0,3.83
+EUR,entertainment,65.0,3.32
+EUR,transport,50.0,2.55
+EUR,other,19.99,1.02
+USD,food,60.0,70.59
+USD,transport,25.0,29.41

@@ -1,7 +1,7 @@
-# Allowed values (the "contract" every other module depends on).
+COLUMNS = ["id", "date", "kind", "category", "amount", "currency"]
 KINDS = ["expense", "income"]
 CATEGORIES = ["food", "transport", "rent", "salary", "entertainment", "health", "other"]
-CURRENCIES = ["EUR"]  # Release 1 supports only EUR so totals are never mixed
+CURRENCIES = ["EUR", "USD", "GBP"]
 
 
 def make_transaction(transaction_id, date, kind, category, amount, currency="EUR"):

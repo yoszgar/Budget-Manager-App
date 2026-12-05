@@ -9,6 +9,8 @@ def validate_transaction(date, kind, category, amount, currency):
     Return the amount as a float if everything is fine."""
     try:
         datetime.strptime(date, "%Y-%m-%d")
+        if len(date) != 10:
+            raise ValueError("wrong length")
     except (TypeError, ValueError):
         raise ValueError(f"date must be a real date as YYYY-MM-DD, got {date!r}")
 
